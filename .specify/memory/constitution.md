@@ -1,50 +1,57 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+
+- Version change: 1.0.0 → 2.0.0
+- List of modified principles:
+    - Replaced "Arsitek Konten Edukasi" principles with "Skills AI Agent" development principles.
+    - Added I. Code Excellence & Modularity (Code Quality)
+    - Added II. Rigorous Testing & Reliability (Testing Standards)
+    - Added III. Seamless & Predictable UX (UX Consistency)
+    - Added IV. High-Performance & Scalability (Performance Requirements)
+- Added sections:
+    - Development Workflow
+- Removed sections:
+    - Training Content Architect specific sections (Pedagogi, NotebookLM focus).
+- Templates requiring updates:
+    - ✅ .specify/templates/plan-template.md
+    - ✅ .specify/templates/spec-template.md
+    - ✅ .specify/templates/tasks-template.md
+- Follow-up TODOs:
+    - None
+-->
+# Skills AI Agent Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Code Excellence & Modularity
+**Standards**: All code MUST adhere to strict modular design patterns. Functions must be small, single-purpose, and follow SOLID principles.
+**Rational**: To ensure the agent can be extended with new skills without breaking existing functionality and to facilitate easier debugging and maintenance.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Rigorous Testing & Reliability
+**Standards**: TDD is mandatory for all core logic. Minimum 90% unit test coverage is required for new features. Integration tests MUST verify all inter-skill communication.
+**Rational**: AI agents operate in complex environments; reliability is non-negotiable to prevent unpredictable behavior.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Seamless & Predictable UX
+**Standards**: Every agent response MUST follow a consistent structure. Feedback loops (loading states, execution progress) MUST be clear and immediate. UI components MUST be reused from the standard toolkit.
+**Rational**: Users need to trust the agent; consistency in interaction and feedback builds that trust and reduces learning curves.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. High-Performance & Scalability
+**Standards**: Latency for initial response MUST be under 500ms. Computationally heavy tasks MUST be offloaded to background workers. Memory usage MUST be profiled and optimized for high-concurrency environments.
+**Rational**: Speed is a feature. A slow agent is an unusable agent. Scalability ensures growth without performance degradation.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Security & Safety First
+**Standards**: All data access MUST be scoped and authenticated. Secrets MUST NEVER be committed or logged. User input MUST be sanitized to prevent injection attacks.
+**Rational**: AI agents have significant reach; security failures can have systemic consequences.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Code Review & Quality Gates
+Every PR MUST pass automated linting, type checking, and test suites. Reviewers MUST focus on architectural alignment and adherence to these principles.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Documentation Requirements
+All skills and APIs MUST be documented with clear input/output schemas and usage examples.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution is the supreme source of truth for project standards and guiding principles. It supersedes all other practices and documentation. All development, reviews, and decisions must align with the principles outlined herein. Amendments require a documented proposal, review by stakeholders, and a clear migration plan for any affected components.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 2.0.0 | **Ratified**: 2026-03-28 | **Last Amended**: 2026-03-28
